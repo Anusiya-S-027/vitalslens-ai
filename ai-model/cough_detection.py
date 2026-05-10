@@ -1,0 +1,1 @@
+print("Cough Detection AI Model")
